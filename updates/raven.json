@@ -1,43 +1,43 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "notes": "",
-  "pub_date": "2026-11-26T08:34:53Z",
+  "pub_date": "2026-12-03T15:43:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3JwSWwvbkpUL1VYUHNaTE4zWW01ZEZBWEtOdTJhSDBManlrZmxoZ2JUQnErNnpuVGtoVjdCTlU0bDVmclJucnJoamFQRWZWQUpuMm9SNGN5YWU5UGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTgzCWZpbGU6UmF2ZW5fMi4xLjBfYWFyY2g2NC5hcHAudGFyLmd6CmsreHltOVlvYy96a2NwZ3N5VUEvMHNYcG1lYTZDNUlneXpZcEw0ZEV0Uzl1MktGaW1xaG9tTDRicCtBQUR3L2QrOCtuQXVobUhWNWM4dk91TmRkc0F3PT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3R1cnhBUWVxMW1DVno2c2czVGJKZXZKSjhmRzlaWlpCNUR3OSs2U2hJcjZyMkladVJsS1hmS0dubGJ6TjkwaDBQL0tPb1RWZHk2d24yVERpMjVDSUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyMjgyCWZpbGU6UmF2ZW4uYXBwLnRhci5negl2ZXJzaW9uOjIuMi4wCmFwMHZHeUVlRWJoSGsyUjgyRGRFWWI3Z1o0Wk9kR1lZTGxQNjhsbVk5TzNPNk1vazN4a0hRR0psMXRHZHBNV2lKZzRPUFdXRHZBUFVjUHpKWVBUa0JnPT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3JwSWwvbkpUL1VYUHNaTE4zWW01ZEZBWEtOdTJhSDBManlrZmxoZ2JUQnErNnpuVGtoVjdCTlU0bDVmclJucnJoamFQRWZWQUpuMm9SNGN5YWU5UGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTgzCWZpbGU6UmF2ZW5fMi4xLjBfYWFyY2g2NC5hcHAudGFyLmd6CmsreHltOVlvYy96a2NwZ3N5VUEvMHNYcG1lYTZDNUlneXpZcEw0ZEV0Uzl1MktGaW1xaG9tTDRicCtBQUR3L2QrOCtuQXVobUhWNWM4dk91TmRkc0F3PT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3R1cnhBUWVxMW1DVno2c2czVGJKZXZKSjhmRzlaWlpCNUR3OSs2U2hJcjZyMkladVJsS1hmS0dubGJ6TjkwaDBQL0tPb1RWZHk2d24yVERpMjVDSUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyMjgyCWZpbGU6UmF2ZW4uYXBwLnRhci5negl2ZXJzaW9uOjIuMi4wCmFwMHZHeUVlRWJoSGsyUjgyRGRFWWI3Z1o0Wk9kR1lZTGxQNjhsbVk5TzNPNk1vazN4a0hRR0psMXRHZHBNV2lKZzRPUFdXRHZBUFVjUHpKWVBUa0JnPT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY21lTDlLK3F3MzhoZG9hU1dVaXU4bFJ4ZmhSUmxJZ2dBN0ZRYzBhN1N5aDh2ZkY1SE1BdmM5VkJuZ3BXb2k1c3NSeXY5S1ZCMkVGdmtSUEZMNkNWM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTQ4CWZpbGU6UmF2ZW5fMi4xLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjEuMAp3cTZMVkZxNi9ad2F3b3ZjK05hc0x3OWJXZnpPQUg3bThQdjMxODYrdEp4S2JvTWlJZmlqRFNWRmpXZnpMSitHbGp5RlQveTVSeTVMUTV3U0hOZjVBZz09Cg==",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2dxazhWakpqUTZNNU84UFZHWW5YRURxbm4xMGljR1QrU3ZkTm4vZ242M1V0bE9yTFdvelNzanQ0TUlEN2I4d1pVaXVseElCVExIKzh3aHNWVGh2d3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNDUyCWZpbGU6UmF2ZW5fMi4yLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjIuMApVcWFaTEtNdi9ZUnkxS1NJclhxNFdqbThNeHp1N2lsdXVRTFY5YytmaE5iZ1QyTFNIZWdmd1dhZ0lyaGQ1V2w0RWF2MXhMM1pidEsweC9YeEM2QXZBQT09Cg==",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY21lTDlLK3F3MzhoZG9hU1dVaXU4bFJ4ZmhSUmxJZ2dBN0ZRYzBhN1N5aDh2ZkY1SE1BdmM5VkJuZ3BXb2k1c3NSeXY5S1ZCMkVGdmtSUEZMNkNWM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTQ4CWZpbGU6UmF2ZW5fMi4xLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjEuMAp3cTZMVkZxNi9ad2F3b3ZjK05hc0x3OWJXZnpPQUg3bThQdjMxODYrdEp4S2JvTWlJZmlqRFNWRmpXZnpMSitHbGp5RlQveTVSeTVMUTV3U0hOZjVBZz09Cg==",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2dxazhWakpqUTZNNU84UFZHWW5YRURxbm4xMGljR1QrU3ZkTm4vZ242M1V0bE9yTFdvelNzanQ0TUlEN2I4d1pVaXVseElCVExIKzh3aHNWVGh2d3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNDUyCWZpbGU6UmF2ZW5fMi4yLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjIuMApVcWFaTEtNdi9ZUnkxS1NJclhxNFdqbThNeHp1N2lsdXVRTFY5YytmaE5iZ1QyTFNIZWdmd1dhZ0lyaGQ1V2w0RWF2MXhMM1pidEsweC9YeEM2QXZBQT09Cg==",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY25idDArRTZYbmdKcGNyNGpwcXc4aC9KTlhIOUllZnU5YkR5Nml5d09mdDhwSm1Oc29XeHJZZnBzcVdNY21GUTNobit0QTlWRXh0SmlzRStuZUJ0YmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTQ4CWZpbGU6UmF2ZW5fMi4xLjBfYW1kNjQuZGViCXZlcnNpb246Mi4xLjAKbVZ4elZVdndFekJYMUxPczFWeGZ6YWo0U0RWRnN1SXN0VEtyUVR5ZzM1Z05WVERzY2lrdHFFN0UxeUVyc2E4Vm9qbVVEcnFQeFV0NmNtOXliaW5vQ0E9PQo=",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY21NUCtQdnM3NGJiYW1RcDFBOWtndjRaOWR5YkwzSkRYWDV6dVdvS21FL0tqQXlvN0p2M3NrWVM2UGJrZVVoaHcwQU54aWR0a2NVWElRM2xJZ1crWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNDUyCWZpbGU6UmF2ZW5fMi4yLjBfYW1kNjQuZGViCXZlcnNpb246Mi4yLjAKeVpiTmhNa0VlczBLaE5La1F3ZXN3NUdwekZWK0hwL3FBSGIvaTllQWI5R3gwajZ5OC9pNXhaZFJ3NUdoY1JaMWwxSzBiQ3hJNUpPNWloWmNtTkd3Qnc9PQo=",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2pNeXNIbStEbEhvU09tZjhaVERsWWxEOE1WZ1p4TGFFREpLY2xRMHk5S2V2RXltMXhkV0t2QnlHWG0ycGQzYnZDbmo4Y3hMQi9ZVTV6NWFvRG5FemdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgxOTQ4CWZpbGU6UmF2ZW4tMi4xLjAtMS54ODZfNjQucnBtCXZlcnNpb246Mi4xLjAKaWUraTMwYzIvVmYvUDZtQVJ5QUZXaldsVlRWTmJ2SXZOdXBvaWZ4bGtYb2pkeVdiendRUEp1USthcG0wU1l6UTkyQUVRdHpDTnpDeXhYWkRTWWM2QWc9PQo=",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven-2.1.0-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2x5bC9aRXRNUThXSkRwZEVaVUpZVzl1L0htTzFPdzlVRWtKU2NteUNWRkxSTXNzV2Q1QWF6UlVZRjZjd2ZRanl2dXNjRHJrRVhTeGxRaFRneHBKbmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNDUyCWZpbGU6UmF2ZW4tMi4yLjAtMS54ODZfNjQucnBtCXZlcnNpb246Mi4yLjAKeEtraCtoUUF5M2lMRnZwYmhZaWFtTUg4T1RmTk9tWGJTZlg5NCtkR3pGdzg5Q3VseVU5S3pDdVh1bzIvQ2xYS2Y1dzNtK29NU3ZSdUlsM3pCYzNqQkE9PQo=",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven-2.2.0-1.x86_64.rpm"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3JSd0dhN3NUMExKelpUMy9yaENHRy9RaW1waE1RNUFFRUE2cndqWFZkUWhuZ1hIK1h1OStwdmJVZTR4TUoyTHZKOHNDTXlEM3E5WFMyR2pybHRIQ0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgyMDg2CWZpbGU6UmF2ZW5fMi4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMS4wCkJxc0c4S2VmNkdEYkp3N0FxQ25ZYmFKdFQvbWxtMnRiMi9LZEp4UU4wdDJXRG5JVEtzVy84Q3ZjalNQbDdZaFlFU2I2WEpJTHcrSENCMnA5SEJqRUFRPT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3ZlYm00THdaVjhCS3NBQXNzbkZMWHZDWG95dDF1ckVHUzNpTm9DWXVZZHRDUHV5RmNmZURaU2ViRUNTSk11WUxJd2dESFFMaGtPVW9ibHJRQnFDZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNjM2CWZpbGU6UmF2ZW5fMi4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4wClRVSUwwSTZQc01YRmNQR0ZHSURaRUdzanNhZ0ZlNjQvYXBkSlVtZ202bEdFMXdDZjdDQWZpbDZRZ3dOWjFMR3hlQm1xeTFsQ3pJWGNKenUvRFRlQUJ3PT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3JSd0dhN3NUMExKelpUMy9yaENHRy9RaW1waE1RNUFFRUE2cndqWFZkUWhuZ1hIK1h1OStwdmJVZTR4TUoyTHZKOHNDTXlEM3E5WFMyR2pybHRIQ0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgyMDg2CWZpbGU6UmF2ZW5fMi4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMS4wCkJxc0c4S2VmNkdEYkp3N0FxQ25ZYmFKdFQvbWxtMnRiMi9LZEp4UU4wdDJXRG5JVEtzVy84Q3ZjalNQbDdZaFlFU2I2WEpJTHcrSENCMnA5SEJqRUFRPT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3ZlYm00THdaVjhCS3NBQXNzbkZMWHZDWG95dDF1ckVHUzNpTm9DWXVZZHRDUHV5RmNmZURaU2ViRUNTSk11WUxJd2dESFFMaGtPVW9ibHJRQnFDZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNjM2CWZpbGU6UmF2ZW5fMi4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4wClRVSUwwSTZQc01YRmNQR0ZHSURaRUdzanNhZ0ZlNjQvYXBkSlVtZ202bEdFMXdDZjdDQWZpbDZRZ3dOWjFMR3hlQm1xeTFsQ3pJWGNKenUvRFRlQUJ3PT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2xiRVJXSmVOek5COW9DUnpWRjV4RlplVUNyZmJJVVlmaktuNGhxbWRpVytRKy9nR3JXU2RuWENjNFlhamJ2SmJIeDkwbE9jTU13dUxGS2dpMkJ0V1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgyMDg2CWZpbGU6UmF2ZW5fMi4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4wCmVBMm9rWFZPOTkvQVJmdDdya3BqQ3htY3FaYk94YmtyT1pTU3JqMU1ucEtrRmZsaW9TOXJyRS9pM3M4N0FPSlJSQnZuN1JhRVJWZkgyV3FlbnM0d0R3PT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.1.0/Raven_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY2hsdFV2ZTBoVnQ5d0FGeFl3QWJIc2JNemJ1YXVUK0ZMVW9RdWpwalRzNWNjaUJZcTRBQnJaOW9Gd09pNC84Tms5YWt4cC9LM21KSTMwU1NLQkE1WXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyNjM2CWZpbGU6UmF2ZW5fMi4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMi4wCmgwc3hlR2xGSGcvMWNMS2xKR2U4Q3Bubmsrcmtiblg4Y1dMUXVOcG9oYnkwTEVvMmlieUNiSnNFWXMzQ1BKYzBHdFpIVFZUL0VMaUkzcVFybHcveERRPT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v2.2.0/Raven_2.2.0_x64-setup.exe"
     }
   }
 }
