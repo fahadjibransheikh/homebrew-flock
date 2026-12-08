@@ -1,6 +1,6 @@
 cask "mynah" do
-  version "1.6.3"
-  sha256 "95b87d186fee2e4cc34adbdd8e808fc2ac791bc75325f67c16ecc8989ad7a811"
+  version "1.7.0"
+  sha256 "873b25951eb23f3efefc04e0a25182e74cd0fc83fc43c19602f103fb9ee26a52"
 
   url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/mynah-v#{version}/Mynah_#{version}_aarch64.dmg"
   name "Mynah"
