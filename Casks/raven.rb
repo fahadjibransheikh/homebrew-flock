@@ -1,7 +1,6 @@
 cask "raven" do
   version "2.3.1"
-  sha256 arm:          "a2bf8b2dbf2e04820a6db15ca90ee27df4130753db4fcf9d6fcb8f85b2e5b25c",
-         x86_64_linux: "58f348ad2718d823b13d51561e51247a61589461a39a07e09ab28114b0d87381"
+  sha256 arm: "a2bf8b2dbf2e04820a6db15ca90ee27df4130753db4fcf9d6fcb8f85b2e5b25c"
 
   on_macos do
     url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v#{version}/Raven_#{version}_aarch64.dmg"
@@ -27,45 +26,6 @@ cask "raven" do
       "~/Library/Saved Application State/com.fahadsheikh.raven.savedState",
       "~/Library/WebKit/com.fahadsheikh.raven",
     ]
-  end
-  on_linux do
-    url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v#{version}/Raven_#{version}_amd64.AppImage"
-
-    # The Mac app is sandboxed and updates through Homebrew; only the AppImage replaces itself.
-    auto_updates true
-    depends_on arch: :x86_64
-
-    # Version-less target, so the in-app updater replaces the file in place.
-    app_image "Raven_#{version}_amd64.AppImage", target: "Raven.AppImage"
-
-    # Homebrew only places the AppImage, so add an app launcher entry. Install
-    # steps run with a sandboxed $HOME, so home paths use `base: :home`, and
-    # Exec uses ~ for sh to expand when the launcher starts Raven.
-    postflight_steps do
-      run "/usr/bin/curl",
-          args:           ["-fsSL", "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v{{version}}/raven-icon.png"],
-          stdout_path:    "raven.png",
-          network_access: true
-      copy "raven.png", ".local/share/icons/hicolor/512x512/apps/raven.png", target_base: :home
-      write_file ".local/share/applications/raven.desktop", <<~DESKTOP, base: :home
-        [Desktop Entry]
-        Type=Application
-        Name=Raven
-        Comment=Desktop email client
-        Exec=sh -c "exec ~/Applications/Raven.AppImage"
-        Icon=raven
-        Terminal=false
-        Categories=Network;Email;
-      DESKTOP
-    end
-
-    uninstall_postflight_steps do
-      remove [".local/share/applications/raven.desktop",
-              ".local/share/icons/hicolor/512x512/apps/raven.png"],
-             base: :home
-    end
-
-    zap trash: "~/.local/share/com.fahadsheikh.raven"
   end
 
   name "Raven"
