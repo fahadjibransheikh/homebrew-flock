@@ -6,7 +6,7 @@ cask "raven" do
     url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v#{version}/Raven_#{version}_aarch64.dmg"
 
     depends_on arch: :arm64
-    depends_on macos: :ventura
+    depends_on macos: :sonoma
 
     app "Raven.app"
 
