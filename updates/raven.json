@@ -1,15 +1,15 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "notes": "",
-  "pub_date": "2026-12-25T09:21:59Z",
+  "pub_date": "2026-12-25T11:03:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3IzcjhuNjkrRDZiVFdTUTBkR01CWEhnUVVCYTkwMHhBTCtzMWlDVEc5eEp2ZUdaTjN0YmJGbHFjU3dlclNoeFd6L3ZnU3h3RDdjTTJWNkFNVjFTUVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkwNTE5CWZpbGU6UmF2ZW5fMy4xLjBfYWFyY2g2NC5hcHAudGFyLmd6CkFMOHhNNlhPNzR0UFVIcmFHcmdsNlEzQlYxM0x2ZklJUFZkaHpPdldjSmtSUm9ZTk96dmFjb3M0TlhJaTBvNzBnVWtxQ3I1Wk5mbGdHbWR4S1lzbkR3PT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v3.1.0/Raven_3.1.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3UvNmJ3UFBmbGRaOVhuR3VXcmZjcTJqbEdLazBxTEdPUktidEZEV09xQ2pTSURFYjF4TjFZZW1rMmZ2eSs4TFRFVEVHVDJXTE83a1E4YkxYbGhnVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk2NTg2CWZpbGU6UmF2ZW5fMy4xLjFfYWFyY2g2NC5hcHAudGFyLmd6CkU3RlQ2Zy9XRFNvWnc2L0NEUW9LQjBGSERWdjdNTWdrK1RvNU5Vd3VlRFR2SE96MmdFMm9aZ0ozVHlEaHZpQ0RMS3IrQzhVcGRCaUMwMXBvNDdVVERRPT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v3.1.1/Raven_3.1.1_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3IzcjhuNjkrRDZiVFdTUTBkR01CWEhnUVVCYTkwMHhBTCtzMWlDVEc5eEp2ZUdaTjN0YmJGbHFjU3dlclNoeFd6L3ZnU3h3RDdjTTJWNkFNVjFTUVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkwNTE5CWZpbGU6UmF2ZW5fMy4xLjBfYWFyY2g2NC5hcHAudGFyLmd6CkFMOHhNNlhPNzR0UFVIcmFHcmdsNlEzQlYxM0x2ZklJUFZkaHpPdldjSmtSUm9ZTk96dmFjb3M0TlhJaTBvNzBnVWtxQ3I1Wk5mbGdHbWR4S1lzbkR3PT0K",
-      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v3.1.0/Raven_3.1.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTHJaV3NrQm1YY3UvNmJ3UFBmbGRaOVhuR3VXcmZjcTJqbEdLazBxTEdPUktidEZEV09xQ2pTSURFYjF4TjFZZW1rMmZ2eSs4TFRFVEVHVDJXTE83a1E4YkxYbGhnVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk2NTg2CWZpbGU6UmF2ZW5fMy4xLjFfYWFyY2g2NC5hcHAudGFyLmd6CkU3RlQ2Zy9XRFNvWnc2L0NEUW9LQjBGSERWdjdNTWdrK1RvNU5Vd3VlRFR2SE96MmdFMm9aZ0ozVHlEaHZpQ0RMS3IrQzhVcGRCaUMwMXBvNDdVVERRPT0K",
+      "url": "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v3.1.1/Raven_3.1.1_aarch64.app.tar.gz"
     }
   }
 }
