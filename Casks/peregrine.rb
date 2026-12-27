@@ -1,6 +1,6 @@
 cask "peregrine" do
-  version "1.3.3"
-  sha256 "77a9ee0a48903610a3e4186298af0d4d7e07ba81247472e5b04270c52ed2dc06"
+  version "1.4.0"
+  sha256 "8d00897f34eae9dce2a71cafb306b3efe638c3cc3ca7e0732673326ace0420f0"
 
   url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/peregrine-v#{version}/Peregrine_#{version}_aarch64.dmg"
   name "Peregrine"
@@ -17,12 +17,6 @@ cask "peregrine" do
   depends_on macos: :sequoia
 
   app "Peregrine.app"
-
-  # Signed with a development certificate, not notarized yet, so Gatekeeper would refuse to open it.
-  # Remove this once releases are notarized.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Peregrine.app"]
-  end
 
   uninstall quit: "com.fahadsheikh.peregrine"
 
