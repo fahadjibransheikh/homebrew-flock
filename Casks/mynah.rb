@@ -1,6 +1,6 @@
 cask "mynah" do
-  version "1.7.2"
-  sha256 "82abb0abd79165c4e1254058482351ad5fbd5ffb53c02d70a606825906210dff"
+  version "2.0.0"
+  sha256 "65e5227ed6625c59dd2d283495316df50d29b63c88084281581055f47880556d"
 
   url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/mynah-v#{version}/Mynah_#{version}_aarch64.dmg"
   name "Mynah"
@@ -17,12 +17,6 @@ cask "mynah" do
   depends_on macos: :sonoma
 
   app "Mynah.app"
-
-  # Signed with a development certificate, not notarized yet, so Gatekeeper would refuse to open it.
-  # Remove this once releases are notarized.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Mynah.app"]
-  end
 
   uninstall quit: "com.fahadsheikh.mynah"
 
