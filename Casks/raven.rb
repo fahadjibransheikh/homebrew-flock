@@ -1,6 +1,6 @@
 cask "raven" do
-  version "3.1.1"
-  sha256 arm: "f70b297a5889b5317ba029c345ec958dd71888617e6f254fc8719ab9bd17f00c"
+  version "4.0.0"
+  sha256 arm: "14a63f081def616ecabe9bc4e6eef697166e4752f84ee1ae39bdb87bcdb64771"
 
   on_macos do
     url "https://github.com/fahadjibransheikh/homebrew-flock/releases/download/raven-v#{version}/Raven_#{version}_aarch64.dmg"
